@@ -9,7 +9,7 @@ Site de 1 página, preto com verde neon (identidade da marca). Hero com feixes d
 - Instagram: https://www.instagram.com/voltcelloficial/
 - WhatsApp: wa.me/552132680877 (link wa.me/message/CAU4WOKVBLNEL1 da bio resolve para (21) 3268-0877, mesmo número das legendas)
 - Endereço: Estrada dos Bandeirantes 20.100, Posto Américas, Vargem Pequena (legendas da loja)
-- Modelos: Volt B41 (reel Df99HgYh6Th: dobrável, lítio, 45km) e X16 (post Df5AIEdTJTh: 1000W, 55km, função ré, autopropelido)
+- Modelos: V9 Premium (post Dfp-vOqmCe_), oficina (post Dgf8L1XlP55) e X16 (post Df5AIEdTJTh: 1000W, 55km, função ré, autopropelido)
 - Regra autopropelido (dispensa CNH): Res. CONTRAN 996/2023 (gov.br)
 
 ## Imagens

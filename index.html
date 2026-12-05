@@ -45,7 +45,7 @@ h1,h2,h3{font-family:var(--font-d);line-height:1.05;letter-spacing:-.01em}
 .illus{font:400 10.5px/1.4 var(--font-b);color:var(--grey)}
 header{position:fixed;inset:0 0 auto;z-index:50;backdrop-filter:blur(14px);background:rgba(5,8,5,.55);border-bottom:1px solid var(--line)}
 .hd{width:min(1120px,92vw);margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:10px 0}
-.hd img{height:52px;width:auto;border-radius:50%}
+.hd img{height:34px;width:auto}
 .hd .btn{padding:12px 18px;font-size:13px}
 /* Próxima IA — pinned scroll product section (drop-in module)
    Vars per brand: --pin-accent, --pin-bg1, --pin-bg2 */
@@ -84,7 +84,7 @@ header{position:fixed;inset:0 0 auto;z-index:50;backdrop-filter:blur(14px);backg
 @media(max-width:700px){.pin-tag{top:8.5vh}}
 .ilu{position:absolute;left:12px;bottom:12px;background:rgba(5,8,5,.8);color:#fff;font:600 11px var(--font-b);letter-spacing:.05em;padding:5px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.2)}.hero-img img:not(.hero-logo){aspect-ratio:4/5;object-fit:cover}@media(max-width:700px){.hero-img img:not(.hero-logo){max-height:54svh}}
 section{scroll-margin-top:72px}#contato{padding-bottom:20px}h2{scroll-margin-top:90px}
-</style>
+#oficina{padding-block:80px}.of-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.of-ph{border-radius:20px;overflow:hidden;border:1px solid var(--line)}.of-ph img{width:100%;display:block}.of-in{display:grid;gap:18px}@media(max-width:700px){.of-grid{grid-template-columns:1fr}}</style>
 <style>
 #hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(70% 60% at 70% 20%,#0E2416,var(--bg) 75%);padding:120px 0 80px}
 .prism{position:absolute;inset:0;pointer-events:none;overflow:hidden}
@@ -101,7 +101,7 @@ section{scroll-margin-top:72px}#contato{padding-bottom:20px}h2{scroll-margin-top
 .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
 .hero-img{position:relative;will-change:transform}
 .hero-img img{width:100%;border-radius:26px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 60px rgba(57,255,106,.12)}
-.hero-img img.hero-logo{position:absolute;top:-26px;right:-10px;width:72px;height:auto;border-radius:50%;box-shadow:0 0 0 2px rgba(57,255,106,.6),0 14px 40px rgba(0,0,0,.6);animation:bob 5s ease-in-out infinite}
+.hero-img img.hero-logo{position:absolute;top:-22px;right:-6px;width:150px;height:auto;filter:drop-shadow(0 6px 18px rgba(0,0,0,.7));animation:bob 5s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 .hero-scroll{position:absolute;bottom:26px;left:50%;translate:-50% 0;color:var(--grey);font:600 11px var(--font-d);letter-spacing:.22em;text-transform:uppercase;animation:pulse 2.4s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
@@ -148,7 +148,7 @@ section{position:relative;padding:110px 0}
 .ct-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
 footer{border-top:1px solid var(--line);padding:36px 0 84px;background:var(--bg)}
 .ft{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.ft img{height:52px;width:auto;border-radius:50%}
+.ft img{height:38px;width:auto}
 .ft .soc{display:flex;gap:12px}
 .ft .soc a{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);display:grid;place-items:center;transition:border-color .3s,background .3s}
 .ft .soc a:hover{border-color:var(--grn);background:rgba(57,255,106,.12)}
@@ -168,7 +168,7 @@ footer .demo{display:block;color:var(--white);font:700 13px var(--font-d);letter
   section{padding:80px 0}
   .hd .btn span{display:none}
   .hd .btn{padding:12px 14px}
-  .hero-img img.hero-logo{width:60px;top:-20px;right:0}
+  .hero-img img.hero-logo{position:absolute;top:-22px;right:-6px;width:150px;height:auto;filter:drop-shadow(0 6px 18px rgba(0,0,0,.7));animation:bob 5s ease-in-out infinite}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -182,7 +182,7 @@ footer .demo{display:block;color:var(--white);font:700 13px var(--font-d);letter
 
 <header>
   <div class="hd">
-    <a href="#hero" aria-label="VoltCell - início"><img src="img/logo.png" alt="VoltCell" width="512" height="512"></a>
+    <a href="#hero" aria-label="VoltCell - início"><img src="img/logo.png" alt="VoltCell" width="966" height="228"></a>
     <a class="btn btn-wa" href="https://wa.me/552132680877?text=Ol%C3%A1!%20Vi%20o%20site%20da%20VoltCell%20e%20quero%20saber%20mais%20sobre%20os%20produtos." target="_blank" rel="noopener">
       <svg width="17" height="17" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>
       <span>Chamar no WhatsApp</span>
@@ -211,7 +211,7 @@ footer .demo{display:block;color:var(--white);font:700 13px var(--font-d);letter
     </div>
     <div class="hero-img" id="heroImg">
       <img src="img/x16-r2.webp" alt="Moto elétrica X16 da VoltCell, imagem ilustrativa" width="900" height="1124" fetchpriority="high"><span class="ilu">Imagem ilustrativa</span>
-      <img class="hero-logo" src="img/logo.png" alt="Logo VoltCell" width="512" height="512">
+      <img class="hero-logo" src="img/logo.png" alt="Logo VoltCell" width="966" height="228">
     </div>
   </div>
   <div class="hero-scroll">Role para explorar</div>
@@ -241,19 +241,18 @@ footer .demo{display:block;color:var(--white);font:700 13px var(--font-d);letter
     </div>
     <div class="cards reveal">
       <article class="card">
-        <div class="ph"><img src="img/b41-2.webp" alt="Detalhe da Volt B41, foto publicada pela loja" width="384" height="679" loading="lazy"></div>
+        <div class="ph"><img src="img/v9.webp" alt="V9 Premium, foto publicada pela loja" width="768" height="960" loading="lazy"></div>
         <div class="in">
-          <span class="tag">Dobrável e leve</span>
-          <h3>Volt <span>B41</span></h3>
+          <span class="tag">Estilo e praticidade</span>
+          <h3>V9 <span>Premium</span></h3>
           <ul class="specs">
-            <li>▪ <span><b>Bicicleta elétrica dobrável</b>, fácil de levar e guardar</span></li>
-            <li>▪ <span><b>Bateria de lítio</b> com autonomia de até 45 km</span></li>
-            <li>▪ <span><b>Prática para o dia a dia:</b> trabalho, estudo e passeio</span></li>
+            <li>▪ <span><b>Modelo postado pela loja</b> para quem quer mais praticidade no caminho</span></li>
+            <li>▪ <span><b>Conheça pessoalmente</b> na VoltCell, no Posto Américas</span></li>
           </ul>
-          <p class="illus">Foto publicada pela loja no Instagram, com edição de fundo.</p>
-          <a class="btn btn-wa" href="https://wa.me/552132680877?text=Ol%C3%A1!%20Vi%20a%20Volt%20B41%20no%20site%20da%20VoltCell%20e%20quero%20consultar%20disponibilidade." target="_blank" rel="noopener">
+          <p class="illus">Foto publicada pela loja no Instagram.</p>
+          <a class="btn btn-wa" href="https://wa.me/552132680877?text=Ol%C3%A1!%20Vi%20a%20V9%20Premium%20no%20site%20da%20VoltCell%20e%20quero%20consultar%20disponibilidade." target="_blank" rel="noopener">
             <svg width="16" height="16" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>
-            Quero a Volt B41
+            Quero a V9 Premium
           </a>
         </div>
       </article>
@@ -274,6 +273,31 @@ footer .demo{display:block;color:var(--white);font:700 13px var(--font-d);letter
           </a>
         </div>
       </article>
+    </div>
+  </div>
+</section>
+<section id="oficina">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <h2>Oficina <span>VoltCell</span></h2>
+      <p>Revisão para sua moto ou bicicleta elétrica, no mesmo lugar onde você compra.</p>
+    </div>
+    <div class="of-grid reveal">
+      <figure class="of-ph"><img src="img/oficina.webp" alt="Scooter elétrica azul, arte da VoltCell sobre manutenção" width="800" height="1000" loading="lazy"></figure>
+      <div class="of-in">
+        <ul class="specs">
+          <li>▪ <span><b>Assistência especializada</b></span></li>
+          <li>▪ <span><b>Revisão geral</b></span></li>
+          <li>▪ <span><b>Limpeza detalhada</b></span></li>
+          <li>▪ <span><b>Troca e reforma de estofado</b></span></li>
+          <li>▪ <span><b>Troca de pneu</b> e <b>troca de bateria</b></span></li>
+        </ul>
+        <p class="illus">Serviços divulgados pela loja no Instagram. Consulte a lista completa no WhatsApp.</p>
+        <a class="btn btn-wa" href="https://wa.me/552132680877?text=Ol%C3%A1!%20Vi%20a%20oficina%20no%20site%20da%20VoltCell%20e%20quero%20agendar%20uma%20revis%C3%A3o." target="_blank" rel="noopener">
+          <svg width="16" height="16" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>
+          Agendar revisão
+        </a>
+      </div>
     </div>
   </div>
 </section>
@@ -343,7 +367,7 @@ footer .demo{display:block;color:var(--white);font:700 13px var(--font-d);letter
 <footer>
   <div class="wrap">
     <div class="ft">
-      <img src="img/logo.png" alt="VoltCell" width="512" height="512" loading="lazy">
+      <img src="img/logo.png" alt="VoltCell" width="966" height="228" loading="lazy">
       <div class="soc">
         <a href="https://wa.me/552132680877" target="_blank" rel="noopener" aria-label="WhatsApp da VoltCell">
           <svg width="20" height="20" fill="#39FF6A" aria-hidden="true"><use href="#wa"/></svg>
