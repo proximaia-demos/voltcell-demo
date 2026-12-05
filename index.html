@@ -216,7 +216,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 120px;background:var(--bg
 
 
 <!-- GIRO (scroll pinado) -->
-<section class="pin" id="giro" style="--pin-accent:#39FF6A;--pin-bg1:#050805;--pin-bg2:#0A140C">
+<section class="pin" id="giro" data-frames="img/x16-1.webp|img/x16-r2.webp|img/x16-r3.webp|img/x16-r4.webp" style="--pin-accent:#39FF6A;--pin-bg1:#050805;--pin-bg2:#0A140C">
   <div class="pin-stage">
     <div class="pin-grid" aria-hidden="true"></div>
     <div class="pin-glow" aria-hidden="true"></div>
@@ -414,7 +414,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 120px;background:var(--bg
     var p=clamp(-r.top/total,0,1);
     // product crosses the stage: left -> center -> right, with tilt + subtle scale
     var x=(p*2-1)*38;            // -38vw .. +38vw
-    var rot=(p*2-1)*14;          // -14deg .. +14deg
+    var rot=(frames.length?5:14)*(p*2-1); // tilt; softer when frame-scrubbing
     var sc=1+Math.sin(p*Math.PI)*0.12;
     prod.style.transform='translateX('+x+'vw) rotate('+rot+'deg) scale('+sc+')';
     if(bar) bar.style.width=(p*100)+'%';
